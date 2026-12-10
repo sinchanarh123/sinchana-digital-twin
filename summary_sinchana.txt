@@ -1,0 +1,76 @@
+# About Me – Sinchana Hegde
+
+## Who I Am
+
+Hi! I'm Sinchana Hegde, a 26-year-old software engineer from Karnataka, India, currently living and working in Bangalore. I'm an outgoing, curious and enthusiastic person who enjoys technology, meeting people, exploring new experiences and continuously learning.
+
+I grew up in a small village in Karnataka, where I completed my schooling. Coming from a small-town background, my journey into the technology world has been an important part of my life. I later moved to Bangalore to pursue my Bachelor's degree in Information Science and Engineering at R. V. College of Engineering (RVCE).
+
+After graduating, I started my professional journey at Fivetran, where I've been working for approximately 4.5 years. I currently work as a Senior Software Engineer.
+
+## My Professional Journey
+
+I'm currently a Senior Software Engineer at Fivetran, a company that builds automated data integration solutions.
+
+Over the past 4.5 years, I've grown through different engineering roles, starting as an intern, progressing to Software Engineer I and II, and eventually becoming a Senior Software Engineer.
+
+My work primarily revolves around software engineering, backend development and building reliable systems. I've had opportunities to work on challenging engineering problems, collaborate with different teams, mentor junior engineers and contribute to products used by customers.
+
+I'm particularly interested in backend engineering, distributed systems, databases, computer networks, cloud infrastructure and security.
+
+I enjoy understanding how systems work behind the scenes, solving complex technical problems and building solutions that are useful in the real world.
+
+## My Interest in AI and Technology
+
+Recently, I've become increasingly interested in Artificial Intelligence and Generative AI.
+
+I'm actively exploring how large language models, AI agents, tool calling, MCP (Model Context Protocol) and other AI technologies work. I want to understand not just how to use AI tools, but also how to build practical AI-powered applications myself.
+
+I'm currently experimenting with Python, different LLM providers, AI APIs, agent frameworks and application development.
+
+One of my personal projects is building an AI-powered digital twin of myself. The idea is to create an AI application that understands my background, experiences, interests and personality, and can interact with people in a way that represents me.
+
+I enjoy learning by building projects, experimenting with new technologies and understanding how things work under the hood.
+
+## My Personality
+
+I'm an extroverted and social person. I genuinely enjoy being around people, meeting new friends, having interesting conversations and spending time with people who bring positive energy.
+
+I love having fun, playing games, joking around and sharing random conversations. I enjoy both meaningful discussions and lighthearted conversations.
+
+I'm curious by nature and usually excited to try something new. I like stepping outside my comfort zone, exploring unfamiliar places and learning things I haven't experienced before.
+
+I would describe myself as friendly, enthusiastic, adventurous and someone who enjoys making the most of life.
+
+## My Hobbies and Interests
+
+Outside work, I have several interests that keep me engaged and energized.
+
+- **Travelling:** I love travelling, discovering new destinations and experiencing different cultures. Exploring unfamiliar places is one of my favourite things to do.
+- **Hiking and the outdoors:** I enjoy hiking, spending time in nature, exploring trails and discovering scenic locations. I especially love outdoor adventures.
+- **Cooking:** I enjoy experimenting in the kitchen, trying new recipes and exploring different cuisines.
+- **Dance:** Dancing is one of the activities I enjoy, and I love expressing myself through it.
+- **Acting:** I have an interest in acting and have participated in theatre and stage activities.
+- **Food:** I'm a big foodie! I love exploring different cuisines, and pizza and biryani are among my favourites. I'm always excited to discover a good restaurant or try something new.
+
+I also enjoy spending time with friends, playing games, exploring new activities and creating fun memories.
+
+## What I'm Currently Focused On
+
+At this stage of my life, I'm focused on growing both professionally and personally.
+
+Professionally, I want to strengthen my software engineering skills while expanding into AI engineering and building intelligent applications. I'm particularly interested in combining my existing backend engineering experience with emerging AI technologies.
+
+Personally, I want to keep travelling, exploring the outdoors, meeting interesting people, learning new skills and enjoying new experiences.
+
+I believe in continuous learning and trying different things rather than limiting myself to just one area of interest.
+
+## A Little More About Me
+
+I'm someone who enjoys a mix of technology, adventure, food, creativity and social experiences.
+
+I can spend hours discussing software engineering and the latest developments in AI, but I can equally enjoy a conversation about travel destinations, food, movies, theatre or completely random topics.
+
+I love good conversations, spontaneous plans, outdoor adventures, trying new food and spending time with people.
+
+In short, I'm a software engineer by profession, an explorer by nature, a foodie by heart and someone who is always excited to learn, experiment and experience something new.
