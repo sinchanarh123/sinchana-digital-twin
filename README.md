@@ -18,6 +18,7 @@ The goal is to explore Generative AI and understand how LLM-powered applications
 - **Context-Aware Responses:** Uses personal information and background documents to generate relevant answers.
 - **Tool Calling:** Explore how LLMs can identify and invoke external functions to extend their capabilities.
 - **Conversational Interface:** Built using Gradio for an interactive chat experience.
+- **Mobile Notifications:** Sends real-time mobile push notifications using the Pushover API.
 
 ## Technology Stack
 
@@ -37,6 +38,8 @@ The goal is to explore Generative AI and understand how LLM-powered applications
 4. The LLM generates a response based on the supplied context.
 5. The application displays the response in the chat interface.
 6. When a request requires a tool, the application handles the LLM's tool call, executes the corresponding Python function and sends the tool result back to the LLM.
+7. If the digital twin cannot answer a question, it records the question and triggers a Pushover mobile notification so I can review it.
+8. Contact Requests: If a visitor wants to connect, the digital twin asks for their email address and records it for follow-up.
 
 ## Project Structure
 
@@ -55,29 +58,39 @@ sinchana-digital-twin/
 
 ## Running Locally
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone <YOUR_GITHUB_REPOSITORY_URL>
 cd sinchana-digital-twin
 ```
 
-### 2. Create a virtual environment
+### 2. Create and Activate a Virtual Environment
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 ```
 
-### 3. Install dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Configure environment variables
+### 4. Configure Pushover Notifications
 
-Create a local `.env` file with the credentials required by the application:
+Pushover is used to send mobile notifications when the digital twin encounters questions it cannot answer.
+
+1. Install the [Pushover mobile app](https://pushover.net/) on your phone.
+2. Create a Pushover account and sign in.
+3. Find your **User Key** in your Pushover dashboard.
+4. Create a new application on the Pushover website to obtain your **API Token**.
+5. Keep both credentials handy for the next step.
+
+### 5. Configure Environment Variables
+
+Create a `.env` file in the project's root directory and add the required credentials:
 
 ```env
 OPENAI_API_KEY=your_api_key
@@ -85,19 +98,26 @@ PUSHOVER_USER=your_user_key
 PUSHOVER_TOKEN=your_app_token
 ```
 
-Never commit your `.env` file or expose API credentials.
+Replace the placeholder values with your actual credentials.
 
-### 5. Run the application
+**Important:** Never commit your `.env` file to GitHub or expose your API credentials.
+
+### 6. Run the Application
+
+Start the application locally:
 
 ```bash
 python app.py
 ```
 
+Open the local URL displayed in your terminal to interact with your digital twin.
+
 ## Deployment
 
-The application is deployed using [Render](https://render.com).
+The application is deployed using [Render](https://render.com/).
 
-**Live Demo:** Add your Render application URL here after deployment.
+The required environment variables, including the LLM API key and Pushover credentials, are configured securely under the Render service's **Environment** settings.
+
+**Live Demo:** [Add your Render application URL here](YOUR_RENDER_APP_URL)
 
 ---
-
