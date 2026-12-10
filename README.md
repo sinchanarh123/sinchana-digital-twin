@@ -2,6 +2,8 @@
 
 An AI-powered digital twin that represents my professional journey, technical expertise, personality, interests and experiences. It allows people to interact with an AI assistant that can answer questions about me through a conversational interface.
 
+🌐 **Live Demo:** [Try my AI Digital Twin](https://sinchana-digital-twin.onrender.com/)
+
 ## About the Project
 
 This project explores building a personalized AI assistant that acts as my digital representation.
